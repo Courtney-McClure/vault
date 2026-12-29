@@ -1,7 +1,7 @@
 # Unofficial
 
 **This is not Courtney Rose's account, site or repository.** A friend, Christopher
-([drasticstatic](https://github.com/drasticstatic) on GitHub), made this home as a tribute, and keeps it. Courtney Rose has not been asked, and has not agreed to anything here.
+([drasticstatic](https://github.com/drasticstatic) on GitHub), made this home as a tribute, and keeps it. Courtney Rose has not been asked, and has not agreed to anything here. It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys.
 
 **Courtney Rose's own site is the real front door: <https://myarchitectera.com/>.** For anything Courtney Rose says, offers or does, go there.
 
